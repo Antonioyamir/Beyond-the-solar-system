@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0d1117;
+    color: #e6edf3;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #161b22;
+    border-bottom: 1px solid #30363d;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 70px;
+    height: auto;
+}
+
+.logotext h2 {
+    color: white;
+}
+
+.logotext p {
+    color: #8b949e;
+}
+
+.nav-inicio {
+    margin-left: auto;
+}
+
+.nav-inicio a {
+    color: #58a6ff;
+    text-decoration: none;
+}
+
+nav ul {
+    margin-top: 15px;
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: #58a6ff;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #58a6ff;
+    margin-bottom: 30px;
+}
+
+section {
+    margin-top: 40px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #58a6ff;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.nav-stars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.gj3323,
+.gj3379,
+.gliese570 {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.gj3323:hover,
+.gj3379:hover,
+.gliese570:hover {
+    transform: translateY(-5px);
+}
+
+.gj3323 img,
+.gj3379 img,
+.gliese570 img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gj3323 h4,
+.gj3379 h4,
+.gliese570 h4 {
+    padding: 15px 15px 0;
+    color: #58a6ff;
+}
+
+.gj3323 p,
+.gj3379 p,
+.gliese570 p {
+    padding: 10px 15px;
+}
+
+.gj3323 a,
+.gj3379 a,
+.gliese570 a {
+    display: block;
+    margin: 15px;
+    padding: 10px;
+    text-align: center;
+    background: #238636;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.gj3323 a:hover,
+.gj3379 a:hover,
+.gliese570 a:hover {
+    background: #2ea043;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #30363d;
+    color: #8b949e;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        flex-wrap: wrap;
+    }
+}
